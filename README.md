@@ -1,2 +1,3 @@
-# super-cli-tool-al4b
-A repository to test GitHub automation for issue management
+# Super Cli Tool Al4B
+
+A repository to test GitHub automation for issue management.
